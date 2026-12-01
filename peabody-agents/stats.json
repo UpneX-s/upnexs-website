@@ -1,11 +1,21 @@
 {
-  "updated": "2026-11-25",
-  "screened": 152,
-  "approved": 75,
-  "review": 12,
+  "updated": "2026-12-02",
+  "screened": 154,
+  "approved": 76,
+  "review": 13,
   "declined": 66,
   "avg_turnaround": "Minutes from submission",
   "recent": [
+    {
+      "date": "Dec 02, 2026",
+      "outcome": "REVIEW",
+      "recipients": "Kelly, Leasing, Tino \u00b7 Hari CC"
+    },
+    {
+      "date": "Dec 01, 2026",
+      "outcome": "APPROVE",
+      "recipients": "Kelly, Leasing, Tino \u00b7 Hari CC"
+    },
     {
       "date": "Nov 25, 2026",
       "outcome": "APPROVE",
@@ -34,16 +44,6 @@
     {
       "date": "Nov 04, 2026",
       "outcome": "REVIEW",
-      "recipients": "Kelly, Leasing, Tino \u00b7 Hari CC"
-    },
-    {
-      "date": "Oct 26, 2026",
-      "outcome": "DECLINE",
-      "recipients": "Kelly, Leasing, Tino \u00b7 Hari CC"
-    },
-    {
-      "date": "Oct 25, 2026",
-      "outcome": "APPROVE",
       "recipients": "Kelly, Leasing, Tino \u00b7 Hari CC"
     }
   ]
