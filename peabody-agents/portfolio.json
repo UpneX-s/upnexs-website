@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-12T00:30:36.188389+00:00",
-  "data_as_of": "2026-12-11T23:36:20.367Z",
+  "updated": "2026-12-13T00:30:32.845867+00:00",
+  "data_as_of": "2026-12-12T23:36:20.612Z",
   "property_count": 220,
   "leasing": {
     "total_units": 219,
     "occupied_units": 186,
     "vacant_units": 33,
-    "pre_leased": 1,
+    "pre_leased": 2,
     "rent_ready_units": 180,
     "not_ready_units": 39,
     "occupancy_pct": 84.9,
-    "leads": 222,
+    "leads": 224,
     "tours": 0,
     "applications": 11,
     "signed_leases": 0,
-    "move_ins": 2
+    "move_ins": 3
   },
   "finance": {
     "market_rent": 641601.3,
@@ -29,8 +29,8 @@
     "gap_to_market": 61209.91
   },
   "maintenance": {
-    "total_requests": 75,
-    "open_requests": 75,
+    "total_requests": 74,
+    "open_requests": 74,
     "closed_requests": 0,
     "avg_completion_hours": 0,
     "completion_rate": 0.0
