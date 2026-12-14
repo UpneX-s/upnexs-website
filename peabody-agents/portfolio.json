@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T00:30:32.845867+00:00",
-  "data_as_of": "2026-12-12T23:36:20.612Z",
+  "updated": "2026-12-14T00:30:30.537906+00:00",
+  "data_as_of": "2026-12-13T23:36:21.751Z",
   "property_count": 220,
   "leasing": {
     "total_units": 219,
@@ -12,7 +12,7 @@
     "occupancy_pct": 84.9,
     "leads": 224,
     "tours": 0,
-    "applications": 11,
+    "applications": 12,
     "signed_leases": 0,
     "move_ins": 3
   },
