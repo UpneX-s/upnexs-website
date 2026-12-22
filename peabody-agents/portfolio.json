@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T00:30:35.123649+00:00",
-  "data_as_of": "2026-12-20T23:38:32.669Z",
+  "updated": "2026-12-22T00:30:29.835105+00:00",
+  "data_as_of": "2026-12-21T23:38:18.830Z",
   "property_count": 221,
   "leasing": {
     "total_units": 220,
@@ -10,36 +10,36 @@
     "rent_ready_units": 179,
     "not_ready_units": 41,
     "occupancy_pct": 84.5,
-    "leads": 264,
+    "leads": 275,
     "tours": 0,
-    "applications": 16,
+    "applications": 19,
     "signed_leases": 0,
     "move_ins": 2
   },
   "finance": {
     "market_rent": 652252.3,
     "scheduled_rent": 571201.39,
-    "collected": 5055803.48,
-    "amount_receivable": 12689.7,
-    "good_debt": 12689.7,
+    "collected": 5050677.98,
+    "amount_receivable": 13089.7,
+    "good_debt": 13089.7,
     "bad_debt": 0.0,
     "concessions": 0.0,
-    "collection_rate": 97.8,
-    "delinquency_rate": 2.2,
+    "collection_rate": 97.7,
+    "delinquency_rate": 2.3,
     "gap_to_market": 81050.91
   },
   "maintenance": {
-    "total_requests": 65,
-    "open_requests": 65,
+    "total_requests": 63,
+    "open_requests": 63,
     "closed_requests": 0,
     "avg_completion_hours": 0,
     "completion_rate": 0.0
   },
   "renewal": {
     "total_offers": 24,
-    "renewed": 12,
+    "renewed": 14,
     "not_renewed": 4,
     "month_to_month": 0,
-    "renewal_rate": 50.0
+    "renewal_rate": 58.3
   }
 }
